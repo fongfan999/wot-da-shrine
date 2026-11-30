@@ -11,7 +11,7 @@ self.addEventListener('push', (e) => {
   let m = {};
   try { m = e.data ? e.data.json() : {}; } catch { m = { body: e.data?.text() ?? '' }; }
   const url = new URL(m.url || '/', self.location.origin).href;
-  e.waitUntil(self.registration.showNotification(m.title || 'Wot Da Shrine', {
+  e.waitUntil(self.registration.showNotification(m.title || 'Wotda Shrine', {
     body: m.body || '',
     tag: m.tag || undefined,
     renotify: Boolean(m.tag), // a newer word on the same vigil buzzes again, and replaces the old one

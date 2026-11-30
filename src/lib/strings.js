@@ -35,7 +35,7 @@ import { BASE, LOCALE } from './locale.js';
 
 export { LOCALE };
 
-export const BRAND = 'Wot Da Shrine';
+export const BRAND = 'Wotda Shrine';
 
 /** The parts, as one object. */
 function merge(parts) {

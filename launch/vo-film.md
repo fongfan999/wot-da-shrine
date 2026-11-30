@@ -16,7 +16,7 @@ Gợi ý cho Gemini TTS: giọng trung tính, tốc độ 0.9, ngắt ở dấu 
 | 27.8 |  | Mười ba người đã xem. Không ai trả lời. |
 | 30.8 |  | Ai đó gửi ảnh. Sếp: làm đi. |
 | 33.6 |  | Chỉ thiếu… cái bàn thờ. |
-| 36.4 | Đây là gì | Wot Da Shrine. Miếu thờ server online, cho cả team. |
+| 36.4 | Đây là gì | Wotda Shrine. Miếu thờ server online, cho cả team. |
 | 41.4 |  | Gõ shrine chấm wotda chấm app. Thế thôi. |
 | 48.6 | Cả team cùng lạy | Cả team cùng lạy, server lại chạy. Thắp nhang, thỉnh chuông. |
 | 53.2 |  | Và đúng thế: sống lại rồi. |

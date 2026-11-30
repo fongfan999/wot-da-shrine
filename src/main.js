@@ -1,5 +1,5 @@
 /**
- * Wot Da Shrine: what every page runs. Each part of the shrine lives in its own module under app/;
+ * Wotda Shrine: what every page runs. Each part of the shrine lives in its own module under app/;
  * this file loads them in order, binds the keyboard and the altar's buttons, and start() begins the
  * show. The pages' own entries call it: home.js (/ and /tv) with the landing
  * sections and the world line, room.js (/r/:room) with neither.

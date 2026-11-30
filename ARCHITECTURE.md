@@ -1,6 +1,6 @@
 # Architecture
 
-How Wot Da Shrine is put together: the pages, the Worker and the Durable Objects behind
+How Wotda Shrine is put together: the pages, the Worker and the Durable Objects behind
 them, what travels between them, and where each part lives. For using a shrine, see the
 [guide](docs/README.md); for changing one, [CONTRIBUTING.md](CONTRIBUTING.md).
 

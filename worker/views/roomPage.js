@@ -32,7 +32,7 @@ export async function roomPage(c, room, st) {
   const image = previewImage(st, Date.now(), w);
   const res = new HTMLRewriter()
     .on('html', { element(el) { el.setAttribute('lang', lang); } })
-    .on('title', { element(el) { el.setInnerContent(`${title} · Wot Da Shrine`); } })
+    .on('title', { element(el) { el.setInnerContent(`${title} · Wotda Shrine`); } })
     .on('meta[property="og:title"], meta[name="twitter:title"]', { element(el) { el.setAttribute('content', title); } })
     .on('meta[property="og:description"], meta[name="twitter:description"], meta[name="description"]', { element(el) { el.setAttribute('content', description); } })
     .on('meta[property="og:url"]', { element(el) { el.setAttribute('content', `${origin}/r/${room}`); } })

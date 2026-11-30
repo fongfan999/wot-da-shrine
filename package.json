@@ -4,7 +4,7 @@
   "private": true,
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
-  "description": "Wot Da Shrine: pray for uptime, together. A shrine your team keeps so the servers stay up, and prays at when they don't.",
+  "description": "Wotda Shrine: pray for uptime, together. A shrine your team keeps so the servers stay up, and prays at when they don't.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

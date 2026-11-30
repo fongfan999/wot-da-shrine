@@ -27,7 +27,7 @@ export default {
   labelConfession: 'Your confession',
   labelGettingAPairingCode: 'Getting a pairing code',
   labelPairGetting: 'TV pairing · getting a code',
-  labelWotDaShrineHome: 'Wot Da Shrine home',
+  labelWotDaShrineHome: 'Wotda Shrine home',
   labelPeopleInTheShrine: 'People in the shrine',
   labelFullScreen: 'Full screen',
   labelFullScreenF: 'Full screen (F)',

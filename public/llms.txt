@@ -1,4 +1,4 @@
-# Wot Da Shrine
+# Wotda Shrine
 
 > A shrine your team keeps so the servers stay up, and prays at when they don't: a 30-second daily ritual for engineering teams. Bow at standup, bless every deploy, keep the kami (a fox spirit with opinions) fed, and watch your shrine grow with every quiet day. When something breaks anyway, the whole team prays through it, live, on one shared altar. Free, no account, source available.
 

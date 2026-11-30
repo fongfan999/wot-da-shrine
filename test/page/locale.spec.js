@@ -15,7 +15,7 @@ test.describe('in Vietnam', () => {
     await page.goto('/');
     await expect(page.locator('html')).toHaveAttribute('lang', 'vi');
     await expect(page.locator('#btn-light')).toContainText('Thắp nhang');
-    await expect(page).toHaveTitle(/Wot Da Shrine/);
+    await expect(page).toHaveTitle(/Wotda Shrine/);
     await page.waitForLoadState('networkidle');
     const text = await page.locator('body').innerText();
     for (const words of ENGLISH) expect(text, `"${words}" is still in English`).not.toContain(words);

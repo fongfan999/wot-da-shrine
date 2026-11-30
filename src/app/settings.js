@@ -392,6 +392,6 @@ renderHook();
 
 /* ---------- README badge: the room's state as an image, linked to the altar ---------- */
 const badgeUrl = `${location.origin}/api/rooms/${roomName}/badge.svg`;
-const badgeMd = `[![Wot Da Shrine](${badgeUrl})](${location.origin}/r/${roomName})`;
+const badgeMd = `[![Wotda Shrine](${badgeUrl})](${location.origin}/r/${roomName})`;
 $('#room-badge-md').textContent = badgeMd;
 $('#btn-room-badge-copy').addEventListener('click', () => copyText(badgeMd, t('badgeCopied')));

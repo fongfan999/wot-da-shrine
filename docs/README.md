@@ -1,4 +1,4 @@
-# The Wot Da Shrine guide
+# The Wotda Shrine guide
 
 Everything a shrine does, a page per part. The [README](../README.md) has the short
 version; this is the long one. For how the code is put together, see

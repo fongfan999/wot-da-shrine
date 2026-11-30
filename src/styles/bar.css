@@ -11,8 +11,8 @@
   background: var(--paper);
 }
 .brand { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; flex-shrink: 0; }
-/* Wot Da Shrine: "Wot Da" is the Wot Da Fong lettering in ink, the product name in cobalt */
-.brand__word { display: block; height: 26px; width: auto; aspect-ratio: 466 / 78; }
+/* Wotda Shrine: "Wotda" is the Wot Da Fong lettering in ink, the product name in cobalt */
+.brand__word { display: block; height: 26px; width: auto; aspect-ratio: 436 / 78; }
 .brand__wot { fill: var(--ink); }
 .brand__shrine { color: var(--accent); }
 /* The Gate leads: the torii over the censer, its posts and bowl on the wordmark's baseline, the torii a little above the letters */

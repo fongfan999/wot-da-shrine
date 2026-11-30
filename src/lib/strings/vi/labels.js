@@ -26,7 +26,7 @@ export default {
   labelConfession: 'Lời nhận lỗi của bạn',
   labelGettingAPairingCode: 'Đang lấy mã ghép nối',
   labelPairGetting: 'Ghép TV · đang lấy mã',
-  labelWotDaShrineHome: 'Trang chủ Wot Da Shrine',
+  labelWotDaShrineHome: 'Trang chủ Wotda Shrine',
   labelPeopleInTheShrine: 'Những người trong miếu',
   labelFullScreen: 'Toàn màn hình',
   labelFullScreenF: 'Toàn màn hình (F)',

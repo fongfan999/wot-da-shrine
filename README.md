@@ -1,7 +1,7 @@
-# Wot Da Shrine 🪔
+# Wotda Shrine 🪔
 
 [![CI](https://github.com/fongfan999/wot-da-shrine/actions/workflows/ci.yml/badge.svg)](https://github.com/fongfan999/wot-da-shrine/actions/workflows/ci.yml)
-[![Wot Da Shrine](https://shrine.wotda.app/api/rooms/demo/badge.svg)](https://shrine.wotda.app/r/demo)
+[![Wotda Shrine](https://shrine.wotda.app/api/rooms/demo/badge.svg)](https://shrine.wotda.app/r/demo)
 
 A shrine your team keeps so the servers stay up, and prays at when they
 don't. Open one, send the link to your teammates, and bow every morning, bless

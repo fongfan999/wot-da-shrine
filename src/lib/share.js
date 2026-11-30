@@ -261,7 +261,7 @@ export function cardSvg(data) {
   <g transform="translate(68 ${H - 92})">
     <!-- the Gate, its posts and bowl on the wordmark's baseline, as in the bar -->
     ${brandMark.replace(/<svg[^>]*>/, '<svg x="0" y="-10" width="54.6" height="46.2" viewBox="2 5.5 28 23.7" fill="none" stroke-linecap="round" stroke-linejoin="round">')}
-    <g transform="translate(65.3 0)">${brandWord.replace(/<svg[^>]*>/, '<svg viewBox="-3.4 -69.4 466 78" width="226" height="38">')}</g>
+    <g transform="translate(65.3 0)">${brandWord.replace(/<svg[^>]*>/, '<svg viewBox="-3.4 -69.4 436 78" width="212" height="38">')}</g>
   </g>
   ${data.link ? linkSvg(data.link, data.url, c) : `<text x="${W - 72}" y="${data.plain ? H - 62 : 84}" text-anchor="end" font-family="${MONO}" font-size="${data.plain ? 20 : 17}" letter-spacing="1" fill="${data.plain ? c.ink : c.muted}">${esc(data.url)}</text>`}
 </svg>`;
@@ -330,7 +330,7 @@ export async function copyImage(blob, link = '') {
   const image = { 'image/png': blob };
   if (link) {
     const src = await new Promise((resolve) => { const r = new FileReader(); r.onload = () => resolve(r.result); r.readAsDataURL(blob); });
-    const rich = { ...image, 'text/plain': new Blob([link], { type: 'text/plain' }), 'text/html': new Blob([`<a href="${esc(link)}"><img src="${src}" alt="Wot Da Shrine"></a><br><a href="${esc(link)}">${esc(link)}</a>`], { type: 'text/html' }) };
+    const rich = { ...image, 'text/plain': new Blob([link], { type: 'text/plain' }), 'text/html': new Blob([`<a href="${esc(link)}"><img src="${src}" alt="Wotda Shrine"></a><br><a href="${esc(link)}">${esc(link)}</a>`], { type: 'text/html' }) };
     try { await navigator.clipboard.write([new ClipboardItem(rich)]); return true; } catch { /* this browser takes only the picture */ }
   }
   try { await navigator.clipboard.write([new ClipboardItem(image)]); return true; } catch { return false; }
