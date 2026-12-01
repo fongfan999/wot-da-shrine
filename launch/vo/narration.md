@@ -2,14 +2,14 @@
 
 [0:00.5] Một câu chuyện có thật.
 [0:02.0] Trước kỳ nghỉ, họ làm thế này.
-[0:03.5] Mà hết sập thật!
+[0:03.5] Mà công nhận hết sập thật!
 [0:06.1] Alibaba thì lên chùa, rung chuông chín tiếng và hô "Tmall! Tmall!".
 [0:11.0] Một Studio game khác ở Trung Quốc thì mang server đi khai quang, dán bùa
 [0:15.0] Ở Đài Loan thì có phong tục cúng bim bim xanh cho server!
 [0:20.0] Còn Việt Nam mình? Gì cũng cúng, mà server thì... chưa.
 [0:25.5] Hăm bảy Tết. Sếp hỏi câu kinh điển.
 [0:28.0] Mười ba người xem... Không ai trả lời! (hihi)... Rồi có người đề xuất. Mà thiếu… cái bàn thờ.
-[0:36.1] Đừng lo, đã có Wot Da Shrine. Miếu thờ server online, cho cả team.
+[0:36.1] Đừng lo, đã có Wotda Shrine. Miếu thờ server online, cho cả team.
 [0:43.3] Tiên học lễ, hậu học... ý nhầm, hậu deploy
 [0:48.6] Cả team cùng lạy... thế là server lại chạy!
 [0:56.6] Sáng nào cũng vái một cái... là chiều tha hồ deploy thoải mái. Ngày nào cũng làm nghi lễ cầu an, đốt sớ, xin xăm là yên tâm

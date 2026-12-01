@@ -1,0 +1,5 @@
+# Re-makeable or superseded: the raw film export (re-export from the Motion artifact),
+# the TTS cache, and the pre-rename backups
+vo/in/
+vo/voice-cache/
+old/
